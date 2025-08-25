@@ -1,0 +1,12 @@
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentDataAccessLayer\bin\Debug\net8.0\StudentDataAccessLayer.deps.json
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentDataAccessLayer\bin\Debug\net8.0\StudentDataAccessLayer.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentDataAccessLayer\bin\Debug\net8.0\StudentDataAccessLayer.pdb
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentDataAccessLayer\obj\Debug\net8.0\StudentDataAccessLayer.csproj.AssemblyReference.cache
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentDataAccessLayer\obj\Debug\net8.0\StudentDataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentDataAccessLayer\obj\Debug\net8.0\StudentDataAccessLayer.AssemblyInfoInputs.cache
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentDataAccessLayer\obj\Debug\net8.0\StudentDataAccessLayer.AssemblyInfo.cs
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentDataAccessLayer\obj\Debug\net8.0\StudentDataAccessLayer.csproj.CoreCompileInputs.cache
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentDataAccessLayer\obj\Debug\net8.0\StudentDataAccessLayer.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentDataAccessLayer\obj\Debug\net8.0\refint\StudentDataAccessLayer.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentDataAccessLayer\obj\Debug\net8.0\StudentDataAccessLayer.pdb
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentDataAccessLayer\obj\Debug\net8.0\ref\StudentDataAccessLayer.dll

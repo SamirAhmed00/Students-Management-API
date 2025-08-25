@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Web Development 2024\\RESTFUL API\\StudentClientSide\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7519FEBD-0323-482F-8A25-2E363C1386BE}|StudentClientSide.csproj|d:\\web development 2024\\restful api\\studentclientside\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7519FEBD-0323-482F-8A25-2E363C1386BE}|StudentClientSide.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Samir Ahmed\\Downloads\\02 StudentApiClient v7 - Update Student\\02 StudentApiClient v7 - Update Student\\StudentApiClient\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7519FEBD-0323-482F-8A25-2E363C1386BE}|StudentClientSide.csproj|d:\\web development 2024\\restful api\\studentclientside\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7519FEBD-0323-482F-8A25-2E363C1386BE}|StudentClientSide.csproj|solutionrelative:model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Samir Ahmed\\Downloads\\02 StudentApiClient v7 - Update Student\\02 StudentApiClient v7 - Update Student\\StudentApiClient\\Program.cs",
+              "ToolTip": "C:\\Users\\Samir Ahmed\\Downloads\\02 StudentApiClient v7 - Update Student\\02 StudentApiClient v7 - Update Student\\StudentApiClient\\Program.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAAAPsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T05:54:45.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Web Development 2024\\RESTFUL API\\StudentClientSide\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Web Development 2024\\RESTFUL API\\StudentClientSide\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAJEBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T05:22:32.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Web Development 2024\\RESTFUL API\\StudentClientSide\\Model\\Student.cs",
+              "RelativeDocumentMoniker": "Model\\Student.cs",
+              "ToolTip": "D:\\Web Development 2024\\RESTFUL API\\StudentClientSide\\Model\\Student.cs",
+              "RelativeToolTip": "Model\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T23:23:11.689Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

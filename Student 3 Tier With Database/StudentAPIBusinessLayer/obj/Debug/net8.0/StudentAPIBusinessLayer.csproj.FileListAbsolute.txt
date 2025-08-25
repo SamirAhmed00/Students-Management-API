@@ -1,0 +1,15 @@
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentAPIBusinessLayer\bin\Debug\net8.0\StudentAPIBusinessLayer.deps.json
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentAPIBusinessLayer\bin\Debug\net8.0\StudentAPIBusinessLayer.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentAPIBusinessLayer\bin\Debug\net8.0\StudentAPIBusinessLayer.pdb
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentAPIBusinessLayer\bin\Debug\net8.0\StudentDataAccessLayer.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentAPIBusinessLayer\bin\Debug\net8.0\StudentDataAccessLayer.pdb
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentAPIBusinessLayer\obj\Debug\net8.0\StudentAPIBusinessLayer.csproj.AssemblyReference.cache
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentAPIBusinessLayer\obj\Debug\net8.0\StudentAPIBusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentAPIBusinessLayer\obj\Debug\net8.0\StudentAPIBusinessLayer.AssemblyInfoInputs.cache
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentAPIBusinessLayer\obj\Debug\net8.0\StudentAPIBusinessLayer.AssemblyInfo.cs
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentAPIBusinessLayer\obj\Debug\net8.0\StudentAPIBusinessLayer.csproj.CoreCompileInputs.cache
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentAPIBusinessLayer\obj\Debug\net8.0\StudentA.BCA95842.Up2Date
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentAPIBusinessLayer\obj\Debug\net8.0\StudentAPIBusinessLayer.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentAPIBusinessLayer\obj\Debug\net8.0\refint\StudentAPIBusinessLayer.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentAPIBusinessLayer\obj\Debug\net8.0\StudentAPIBusinessLayer.pdb
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentAPIBusinessLayer\obj\Debug\net8.0\ref\StudentAPIBusinessLayer.dll

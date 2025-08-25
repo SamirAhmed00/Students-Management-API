@@ -1,0 +1,119 @@
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\bin\Debug\net8.0\appsettings.json
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\bin\Debug\net8.0\StudentWebAPI.staticwebassets.endpoints.json
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\bin\Debug\net8.0\StudentWebAPI.exe
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\bin\Debug\net8.0\StudentWebAPI.deps.json
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\bin\Debug\net8.0\StudentWebAPI.runtimeconfig.json
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\bin\Debug\net8.0\StudentWebAPI.dll
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\bin\Debug\net8.0\StudentWebAPI.pdb
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.csproj.AssemblyReference.cache
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.AssemblyInfoInputs.cache
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.AssemblyInfo.cs
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.csproj.CoreCompileInputs.cache
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\scopedcss\bundle\StudentWebAPI.styles.css
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\StudentW.4818F5B7.Up2Date
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.dll
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\refint\StudentWebAPI.dll
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.pdb
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.genruntimeconfig.cache
+D:\Web Development 2024\RESTFUL API\StudentWebAPI\obj\Debug\net8.0\ref\StudentWebAPI.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\appsettings.json
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\StudentWebAPI.staticwebassets.endpoints.json
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\StudentWebAPI.exe
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\StudentWebAPI.deps.json
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\StudentWebAPI.runtimeconfig.json
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\StudentWebAPI.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\StudentWebAPI.pdb
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Azure.Core.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Azure.Identity.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\System.ClientModel.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\StudentAPIBusinessLayer.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\StudentDataAccessLayer.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\StudentAPIBusinessLayer.pdb
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\bin\Debug\net8.0\StudentDataAccessLayer.pdb
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.csproj.AssemblyReference.cache
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.AssemblyInfoInputs.cache
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.AssemblyInfo.cs
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.csproj.CoreCompileInputs.cache
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\scopedcss\bundle\StudentWebAPI.styles.css
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\StudentW.4818F5B7.Up2Date
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\refint\StudentWebAPI.dll
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.pdb
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\StudentWebAPI.genruntimeconfig.cache
+D:\Web Development 2024\RESTFUL API\Student 3 Tier With Database\StudentWebAPI\obj\Debug\net8.0\ref\StudentWebAPI.dll

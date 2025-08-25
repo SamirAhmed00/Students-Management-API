@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Web Development 2024\\RESTFUL API\\Student 3 Tier With Database\\StudentWebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76597626-27EA-492B-833E-2272B45198E5}|..\\StudentDataAccessLayer\\StudentDataAccessLayer.csproj|d:\\web development 2024\\restful api\\student 3 tier with database\\studentdataaccesslayer\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06E310C0-52B4-4495-B886-5BEF434D9663}|StudentWebAPI.csproj|d:\\web development 2024\\restful api\\student 3 tier with database\\studentwebapi\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06E310C0-52B4-4495-B886-5BEF434D9663}|StudentWebAPI.csproj|solutionrelative:controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BE77CBF-0B69-4DBC-A224-8602B3DA614C}|..\\StudentAPIBusinessLayer\\StudentAPIBusinessLayer.csproj|d:\\web development 2024\\restful api\\student 3 tier with database\\studentapibusinesslayer\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "D:\\Web Development 2024\\RESTFUL API\\Student 3 Tier With Database\\StudentWebAPI\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentsController.cs",
+              "ToolTip": "D:\\Web Development 2024\\RESTFUL API\\Student 3 Tier With Database\\StudentWebAPI\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T07:59:12.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentDTO.cs",
+              "DocumentMoniker": "D:\\Web Development 2024\\RESTFUL API\\Student 3 Tier With Database\\StudentDataAccessLayer\\StudentDTO.cs",
+              "RelativeDocumentMoniker": "..\\StudentDataAccessLayer\\StudentDTO.cs",
+              "ToolTip": "D:\\Web Development 2024\\RESTFUL API\\Student 3 Tier With Database\\StudentDataAccessLayer\\StudentDTO.cs",
+              "RelativeToolTip": "..\\StudentDataAccessLayer\\StudentDTO.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAJQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T07:52:08.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Web Development 2024\\RESTFUL API\\Student 3 Tier With Database\\StudentAPIBusinessLayer\\Student.cs",
+              "RelativeDocumentMoniker": "..\\StudentAPIBusinessLayer\\Student.cs",
+              "ToolTip": "D:\\Web Development 2024\\RESTFUL API\\Student 3 Tier With Database\\StudentAPIBusinessLayer\\Student.cs",
+              "RelativeToolTip": "..\\StudentAPIBusinessLayer\\Student.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAGgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T07:43:28.693Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
